@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- The viewport meta tag is REQUIRED for Bootstrap's mobile-first responsive layout -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Brew &amp; Bean Coffee Roasters</title>
+  <meta name="description" content="Brew &amp; Bean is a small-batch coffee roaster and cafe. A Bootstrap 5 lesson page.">
+
+  <!--
+    LESSON NOTE: This whole page uses Bootstrap 5.3 ONLY.
+    There is no style.css and no <style> tag. Every bit of styling comes from Bootstrap classes.
+    The link below loads Bootstrap's CSS from a CDN (a fast, shared server). https://getbootstrap.com/docs/5.3/getting-started/introduction/
+  -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <!--
+    ACCESSIBILITY: A "skip link" lets keyboard users jump past the menu.
+    .visually-hidden-focusable hides it until someone tabs to it.
+  -->
+  <a class="" href="#main">Skip to main content</a>
+
+  <!-- ============================================================
+       HEADER + NAVBAR
+       <header> = intro/navigation area, <nav> = a block of major links.
+       Bootstrap's classes work on ANY element, so we put them on the semantic tag.
+       ============================================================ -->
+  <header>
+    <!-- navbar-expand-lg: the menu is collapsed (hamburger) below the "lg" breakpoint (992px) -->
+    <nav class="" aria-label="">
+      <!-- .container centers the content and gives it a max-width. It is just a wrapper, so <div> is the right element. -->
+      <div class="">
+        <a class="" href="#top">Brew &amp; Bean</a>
+
+        <!-- Hamburger button. data-bs-* attributes tell Bootstrap's JavaScript what to do (no JS for us to write!) -->
+        <button class="" type=""
+                data-bs-toggle="" data-bs-target=""
+                aria-controls="" aria-expanded="" aria-label="">
+          <span class=""></span>
+        </button>
+
+        <div class="" id="">
+          <!--
+            A <menu> is the semantic element for a list of navigation commands.
+            .navbar-nav styles it as a nav bar. ms-auto pushes it to the right.
+            mt-0 removes the default top margin that browsers give <menu>
+            (Bootstrap resets <ul>, but not <menu>).
+          -->
+          <menu class="">
+            <li class=""><a class="" aria-current="" href="#top">Home</a></li>
+            <li class=""><a class="" href="#features">Why Us</a></li>
+            <li class=""><a class="" href="#menu">Menu</a></li>
+            <li class=""><a class="" href="#faq">FAQ</a></li>
+            <li class=""><a class="" href="#contact">Contact</a></li>
+            <!-- ms-lg-3 = margin-start (left), size 3, but only from the lg breakpoint up -->
+            <li class="">
+              <a class="" href="#contact">Order Ahead</a>
+            </li>
+          </menu>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ============================================================
+       MAIN: the unique content of the page. Only ONE <main> per page.
+       ============================================================ -->
+  <main id="">
+
+    <!-- ---------- HERO ----------
+         <section> groups related content and should have a heading.
+         aria-labelledby connects the section to its heading for screen readers. -->
+    <section id="" class="" aria-labelledby="">
+      <div class="">
+        <!-- .row + .col-* = Bootstrap's 12-column grid. align-items-center centers the columns vertically. g-5 = gap between columns. -->
+        <div class="">
+
+          <div class="">
+            <p class="">Small-batch roasters</p>
+            <!-- display-4 = big "display" heading style. fw-bold = bold weight. There is only ONE h1 per page. -->
+            <h1 id="" class="">Coffee roasted this morning. In your cup this afternoon.</h1>
+            <p class="">
+              We roast in small batches every day, bake fresh pastries, and brew every cup to order.
+            </p>
+            <!-- d-grid + d-sm-flex: buttons stack full-width on phones, sit side by side from "sm" up -->
+            <p class="">
+              <a class="" href="#menu">See the menu</a>
+              <a class="" href="#contact">Visit us</a>
+            </p>
+          </div>
+
+          <div class="">
+            <!-- <figure> + <figcaption> = an image with a caption -->
+            <figure class="">
+              <!-- img-fluid = never wider than its container. rounded-3 = rounded corners. shadow = drop shadow. -->
+              <img src="img/hero.jpg" class="" width="1200" height="800"
+                   alt="A freshly poured cup of coffee on a wooden cafe counter">
+              <figcaption class="">Placeholder photo: replace with your own.</figcaption>
+            </figure>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- FEATURES: a grid of cards ---------- -->
+    <section id="" class="" aria-labelledby="">
+      <!-- A <header> can also live inside a section: it is the intro to THAT section -->
+      <header class="">
+        <h2 id="">Why Brew &amp; Bean?</h2>
+        <p class="">Three things we are a little obsessed with.</p>
+      </header>
+
+      <!--
+        row-cols-1 row-cols-md-3: 1 card per row on phones, 3 per row from "md" (768px) up.
+        g-4 = gap between cards.
+      -->
+      <div class="">
+
+        <div class="">
+          <!-- Each card is a self-contained piece of content, so <article> is the right element. h-100 makes all cards the same height. -->
+          <article class="">
+            <img src="img/feature-roast.jpg" class="" width="800" height="500" loading="lazy"
+                 alt="Green coffee beans turning golden brown in a roaster">
+            <div class="">
+              <h3 class="">Roasted daily</h3>
+              <p class="">Beans are roasted in-house every morning, so you always get peak flavour.</p>
+            </div>
+            <footer class="">
+              <a href="#menu" class="">Shop beans</a>
+            </footer>
+          </article>
+        </div>
+
+        <div class="">
+          <article class="">
+            <img src="img/feature-brew.jpg" class="" width="800" height="500" loading="lazy"
+                 alt="A barista pouring hot water over coffee grounds">
+            <div class="">
+              <h3 class="">Brewed to order</h3>
+              <p class="">Pour-over, espresso, or cold brew. Tell us how you like it and we will dial it in.</p>
+            </div>
+            <footer class="">
+              <a href="#menu" class="">See drinks</a>
+            </footer>
+          </article>
+        </div>
+
+        <div class="">
+          <article class="">
+            <img src="img/feature-bake.jpg" class="" width="800" height="500" loading="lazy"
+                 alt="A tray of golden croissants fresh from the oven">
+            <div class="">
+              <h3 class="">Baked fresh</h3>
+              <p class="">Croissants, muffins, and cookies come out of our oven before sunrise.</p>
+            </div>
+            <footer class="">
+              <a href="#menu" class="">See pastries</a>
+            </footer>
+          </article>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ---------- MENU: table + sidebar ----------
+         A common layout: 8 columns of main content + 4 columns of related content.
+         On screens smaller than "lg" the columns stack automatically. -->
+    <section id="" class="" aria-labelledby="">
+      <div class="">
+        <div class="">
+
+          <div class="">
+            <h2 id="" class="">Our menu</h2>
+
+            <!-- .table-responsive adds a horizontal scrollbar on tiny screens instead of breaking the layout -->
+            <div class="">
+              <table class="">
+                <caption class="">Prices are in Canadian dollars.</caption>
+                <thead>
+                  <tr>
+                    <th scope="">Item</th>
+                    <th scope="">Type</th>
+                    <th scope="" class="">Price</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="">House drip coffee</th>
+                    <td>Drink</td>
+                    <td class="">$3.00</td>
+                  </tr>
+                  <tr>
+                    <th scope="">Flat white</th>
+                    <td>Drink</td>
+                    <td class="">$4.75</td>
+                  </tr>
+                  <tr>
+                    <th scope="">
+                      Maple cold brew
+                      <!-- Badges are small labels. text-bg-success = green background with readable text -->
+                      <span class="">New</span>
+                    </th>
+                    <td>Drink</td>
+                    <td class="">$5.25</td>
+                  </tr>
+                  <tr>
+                    <th scope="">Butter croissant</th>
+                    <td>Pastry</td>
+                    <td class="">$3.50</td>
+                  </tr>
+                  <tr>
+                    <th scope="">
+                      Oat &amp; raisin cookie
+                      <span class="">Vegan</span>
+                    </th>
+                    <td>Pastry</td>
+                    <td class="">$2.75</td>
+                  </tr>
+                  <tr>
+                    <th scope="">House blend beans (340 g)</th>
+                    <td>Retail</td>
+                    <td class="">$16.00</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- <aside> = content related to, but separate from, the main content. We can put the grid class right on the <aside>. -->
+          <aside class="" aria-labelledby="">
+            <div class="">
+              <h3 id="" class="">Today's special</h3>
+              <div class="">
+                <p class="">Pumpkin spice latte + croissant</p>
+                <p class="">Just $7.50 until 11 a.m.</p>
+                <!-- Alerts are for short, important messages. alert-warning = yellow. -->
+                <p class="" role="">Limited to 20 per day!</p>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- TESTIMONIALS ---------- -->
+    <section class="" aria-labelledby="">
+      <h2 id="" class="">What our customers say</h2>
+
+      <div class="">
+        <div class="">
+          <!-- Bootstrap's quote pattern: <figure> > <blockquote> + <figcaption>. All semantic! -->
+          <figure class="">
+            <blockquote class="">
+              <p>The best flat white in the city, and the croissants are unreal.</p>
+            </blockquote>
+            <figcaption class="">
+              Sam T., <cite title="">regular since 2022</cite>
+            </figcaption>
+          </figure>
+        </div>
+        <div class="">
+          <figure class="">
+            <blockquote class="">
+              <p>I order a bag of the house blend every two weeks. It never disappoints.</p>
+            </blockquote>
+            <figcaption class="">
+              Priya K., <cite title="">online subscriber</cite>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- ABOUT: a two-column layout with reordering ---------- -->
+    <section id="" class="" aria-labelledby="">
+      <div class="">
+        <div class="">
+
+          <!-- order-lg-2 puts the image on the RIGHT on large screens, but it stays on TOP on phones -->
+          <div class="">
+            <figure class="">
+              <img src="img/about.jpg" class="" width="1000" height="700" loading="lazy"
+                   alt="The front counter and seating area inside Brew and Bean">
+              <figcaption class="">Our shop on a quiet Tuesday morning.</figcaption>
+            </figure>
+          </div>
+
+          <article class="">
+            <h2 id="">Our story</h2>
+            <p>
+              Brew &amp; Bean started in 2019 with a single secondhand roaster and a lot of curiosity.
+              Today we still roast every batch ourselves and buy directly from farms we know by name.
+            </p>
+            <p>
+              Stop in, say hello, and ask us what is on the roaster today.
+            </p>
+            <!-- list-group: a clean, bordered list. We use <ul> here because this is a plain content list, not navigation. -->
+            <ul class="">
+              <li class="">Direct-trade beans from 6 farms</li>
+              <li class="">Compostable cups and lids</li>
+              <li class="">Free refills on drip coffee when you stay in</li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- FAQ: accordion (a Bootstrap JavaScript component) ---------- -->
+    <section id="" class="" aria-labelledby="">
+      <h2 id="" class="">Frequently asked questions</h2>
+
+      <!--
+        Accordions are a component with a fixed structure, so these <div>s are fine:
+        divs are the right choice when no semantic element fits.
+        Each item's button and panel are linked by data-bs-target and id.
+      -->
+      <!-- Instead of writing custom CSS to limit the width, we use the grid: a centered 8-column-wide column -->
+      <div class="">
+      <div class="">
+      <div class="" id="">
+        <div class="">
+          <h3 class="">
+            <button class="" type="" data-bs-toggle=""
+                    data-bs-target="#faq-1" aria-expanded="true" aria-controls="faq-1">
+              Do you have non-dairy milk?
+            </button>
+          </h3>
+          <!-- "show" means this panel starts open. data-bs-parent makes the accordion close others when one opens. -->
+          <div id="" class="" data-bs-parent="">
+            <div class="">Yes! We have oat, soy, and almond milk at no extra charge.</div>
+          </div>
+        </div>
+
+        <div class="">
+          <h3 class="">
+            <button class="" type="" data-bs-toggle=""
+                    data-bs-target="#faq-2" aria-expanded="false" aria-controls="faq-2">
+              Can I buy beans online?
+            </button>
+          </h3>
+          <div id="" class="" data-bs-parent="#faq-accordion">
+            <div class="">Yes. Choose whole bean or ground, and we ship within two days of roasting.</div>
+          </div>
+        </div>
+
+        <div class="">
+          <h3 class="">
+            <button class="" type="" data-bs-toggle=""
+                    data-bs-target="#faq-3" aria-expanded="false" aria-controls="faq-3">
+              Is the cafe wheelchair accessible?
+            </button>
+          </h3>
+          <div id="" class="" data-bs-parent="#faq-accordion">
+            <div class="">Yes. We have a step-free entrance and an accessible washroom.</div>
+          </div>
+        </div>
+      </div>
+      </div>
+      </div>
+    </section>
+
+    <!-- ---------- CONTACT: form + hours ---------- -->
+    <section id="" class="" aria-labelledby="">
+      <div class="">
+        <h2 id="" class="">Get in touch</h2>
+
+        <div class="">
+
+          <div class="">
+            <!-- A form's layout can ALSO use the grid: .row on the <form>, .col-* on each field -->
+            <form class="" action="#" method="post">
+
+              <div class="">
+                <!-- Every input needs a <label>. "for" matches the input's id. -->
+                <label for="first-name" class="">First name</label>
+                <input type="text" class="" id="first-name" name="first-name" required>
+              </div>
+
+              <div class="col-md-6">
+                <label for="last-name" class="form-label">Last name</label>
+                <input type="text" class="form-control" id="last-name" name="last-name" required>
+              </div>
+
+              <div class="col-12">
+                <label for="email" class="">Email</label>
+                <input type="email" class="" id="email" name="email"
+                       aria-describedby="email-help" required>
+                <!-- .form-text = small grey helper text under a field -->
+                <div id="email-help" class="">We will never share your email.</div>
+              </div>
+
+              <div class="">
+                <label for="" class="">Topic</label>
+                <select class="" id="" name="topic">
+                  <option>General question</option>
+                  <option>Catering</option>
+                  <option>Wholesale beans</option>
+                </select>
+              </div>
+
+              <!-- <fieldset> + <legend> group related radio buttons -->
+              <fieldset class="">
+                <legend class="">Preferred reply</legend>
+                <div class="">
+                  <input class="" type="radio" name="reply" id="reply-email" value="email" checked>
+                  <label class="" for="reply-email">Email</label>
+                </div>
+                <div class="">
+                  <input class="" type="radio" name="reply" id="reply-phone" value="phone">
+                  <label class="" for="reply-phone">Phone</label>
+                </div>
+              </fieldset>
+
+              <div class="">
+                <label for="message" class="">Message</label>
+                <textarea class="" id="message" name="message" rows="4" required></textarea>
+              </div>
+
+              <div class="">
+                <div class="">
+                  <input class="" type="checkbox" id="newsletter" name="newsletter">
+                  <label class="" for="newsletter">Send me the monthly newsletter</label>
+                </div>
+              </div>
+
+              <div class="">
+                <button type="submit" class="">Send message</button>
+              </div>
+            </form>
+          </div>
+
+          <aside class="" aria-labelledby="hours-heading">
+            <div class="">
+              <div class="">
+                <h3 id="" class="">Opening hours</h3>
+                <!--
+                  <dl> = description list: term (<dt>) + description (<dd>) pairs.
+                  Perfect for "label: value" data like opening hours. Bootstrap lets us use the grid on it too.
+                -->
+                <dl class="">
+                  <dt class="">Mon to Fri</dt>
+                  <dd class="">7:00 a.m. to 6:00 p.m.</dd>
+                  <dt class="">Saturday</dt>
+                  <dd class="">8:00 a.m. to 5:00 p.m.</dd>
+                  <dt class="">Sunday</dt>
+                  <dd class="">9:00 a.m. to 3:00 p.m.</dd>
+                </dl>
+              </div>
+            </div>
+          </aside>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       FOOTER
+       text-bg-dark = dark background + light text in one class.
+       data-bs-theme="dark" switches Bootstrap's colours (links, muted text) to dark mode for everything inside.
+       ============================================================ -->
+  <footer class="" data-bs-theme="">
+    <div class="">
+      <div class="">
+
+        <div class="">
+          <p class="">Brew &amp; Bean</p>
+          <!-- <address> is for contact information -->
+          <address class="">
+            123 Example Street<br>
+            Barrie, ON L4M 0A0<br>
+            <a href="tel:+17055550123">(705) 555-0123</a><br>
+            <a href="mailto:hello@example.com">hello@example.com</a>
+          </address>
+        </div>
+
+        <nav class="" aria-label="Footer navigation">
+          <p class="">Explore</p>
+          <!-- .nav + .flex-column = a vertical list of links. Again we use <menu> for navigation. -->
+          <menu class="">
+            <li class=""><a class="" href="#features">Why Us</a></li>
+            <li class=""><a class="" href="#menu">Menu</a></li>
+            <li class=""><a class="" href="#faq">FAQ</a></li>
+            <li class=""><a class="" href="#contact">Contact</a></li>
+          </menu>
+        </nav>
+
+        <div class="">
+          <p class="">Stay in the loop</p>
+          <p class="">Seasonal drinks and new roasts, once a month.</p>
+          <a class="" href="#contact">Join the newsletter</a>
+        </div>
+
+      </div>
+
+      <hr class="">
+
+      <!-- <small> is for fine print such as copyright. -->
+      <p class=""><small>&copy; 2026 Brew &amp; Bean. Demo page for a college lesson.</small></p>
+    </div>
+  </footer>
+
+  <!--
+    Bootstrap's JavaScript bundle. It powers the hamburger menu and the accordion.
+    It goes at the END of <body> so the page content loads first.
+  -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
