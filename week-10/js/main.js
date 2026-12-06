@@ -9,7 +9,7 @@ const pageMeta = {
     },
     about: {
         title: "About",
-            description: "This is an about description"    
+        description: "This is an about description"    
     },
     contact: {
         title: "Contact",
@@ -45,14 +45,14 @@ const favourites = [
 // Build
 // MetaData goes in the <head>
 const meta = pageMeta[page];
-renderHead(createMetadata(meta.title, meta.decsription, meta.robots));
+renderHead(createMetadata(meta.title, meta.description, meta.robots));
 // Fill our pages
 render("#site-header", createHeader(page));
-render("#site-footer", createFooter(sitName));
-render("#cta", createCallToAction(ctaContentContent[page]));
+render("#site-footer", createFooter(siteName));
+render("#cta", createCallToAction(ctaContent[page]));
 // Turn every object in the array into a card
 const cardHtml = favourites
     .map((item) => createCard(item.title, item.text))
     .join("");
 
-render("#cards", cardsHtml);
+render("#cards", cardHtml);
