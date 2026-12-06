@@ -15,14 +15,18 @@ function createFooter(name, year = new Date().getFullYear()){
         `;
 }
 
+//Safety Function
+function escapeAttribute(text){
+    return String(text).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
+}
 // Metadata Component
 function createMetadata(title, description, robots = "index, follow"){
-    const fullTitle = '${title} / Retro Product Micro-site';
+    const fullTitle = `${title} / Retro Product Micro-site`;
     return `
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
         <meta name="robots" content="${escapeAttribute(robots)}">
-        <meta name="descrition" content="${escapeAttribute(description)}">
+        <meta name="description" content="${escapeAttribute(description)}">
         <title>${escapeAttribute(fullTitle)}</title>
     `;
 }
@@ -36,4 +40,9 @@ function render(selector, html){
         return;
     }
     element.innerHTML = html;
+}
+
+//Render Head
+function renderHead(html){
+    document.head.insertAdjacentHTML("afterbegin", html);
 }

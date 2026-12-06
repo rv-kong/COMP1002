@@ -11,12 +11,12 @@ const navLinks = [
 // Our 1st component ... Metadata
 // Small helper: makes text safe to sit inside an HTML attribute
 function escapeAttribute(text){
-    return String(text).replace(/&/g, "$amp;").replace(/"/g, "&quot;");
+    return String(text).replace(/&/g, "&amp;").replace(/"/g, "&quot;");
 }
 // Title, description, and robots are parameters, so every page can send in its own values.
 function createMetadata(title, description, robots = "index, nofollow"){
     //Every page title end with the site name, for example: "About | Bright Bean Coffee"
-    const fullTitle = '${title} | ${siteName}';
+    const fullTitle = `${title} | ${siteName}`;
     return `
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -34,7 +34,7 @@ function createHeader(currentPage){
         .map((link) => {
             // Ternary operator from Part 1: if this link is the current page,
             // add aria-current="page". Otherwise add nothing ("").
-            const current = link.page === curentPage ? 'aria-current="page"' : "";
+            const current = link.page === currentPage ? 'aria-current="page"' : "";
 
             return `<li><a href="${link.href}" ${current}>${link.label}</a></li>`;
         })
