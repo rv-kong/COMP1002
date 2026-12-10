@@ -16,6 +16,7 @@ const pageMeta = {
         description: "Insert Contact Description Here"
     }
 };
+
 //Build Metadata
 const meta = pageMeta[page];
 renderHead(createMetadata(meta.title, meta.description, meta.robots));

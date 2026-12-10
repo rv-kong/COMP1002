@@ -40,7 +40,7 @@ function createHeader(currentPage){
         })
         .join("");
         return `
-            <a class-"logo href="index".html">${siteName}</a>
+            <a class="logo" href="index.html">${siteName}</a>
             <nav>
                 <menu>
                     ${links}
