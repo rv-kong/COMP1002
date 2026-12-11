@@ -1,3 +1,61 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body{
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #4E4E4E;
+    background-color: #EEEAEA;
+}
+
+main{
+    max-width: 1020px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+}
+
+/* Site Header */
+#site-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #979797;
+}
+.logo{
+    font-family: 'Arial Black', sans-serif;
+    font-size: 5rem;
+    color: #4E4E4E;
+    text-transform: uppercase;
+    letter-spacing: 0.4rem;
+    text-decoration: none;
+
+    /* 3D Effect for Retro Look */
+    text-shadow:
+        7px -1px 0 #8520D2,
+        0px -3px 0 #8520D2,
+        7px -2px 0 #8520D2,
+        7px -4px 0 #8520D2,
+        12px 0 1px rgba(0, 0, 0, 0.1),
+        /* Blurred Shadow Effect*/
+        0 0 5px rgba(0, 0, 0, 0.1),
+        2px 0 3px rgba(0, 0, 0, 0.3),
+        6px 0 5px rgba(0, 0, 0, 0.2),
+        10px 0 10px rgba(0, 0, 0, 0.25),
+        12px 0 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Content */
+#content{
+    flex
+}
+#content-logo{
+
+}
+/* Do Later */
 a[aria-current="page"] {
     color: #3703c5;
     font-weight: bold;

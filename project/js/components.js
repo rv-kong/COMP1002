@@ -26,21 +26,16 @@ function createMetadata(title, description, robots = "index, follow"){
 }
 //Header
 function createHeader(currentPage){
-    const links = navLinks
+    // const links = navLinks
     //All will be changed, just grabbing the skeleton code as the idea for implementation
-        .map((link) => {
-            //Create SNES Controller, Highlight Button into Colour if Hovered
-            const current = link.page === currentPage ? 'aria-current="page"' : "";
-            return `<li><a href="${link.href}" ${current}>${link.label}</a></li>`;
-        })
-        .join("");
+        // .map((link) => {
+        //     //Create SNES Controller, Highlight Button into Colour if Hovered
+        //     const current = link.page === currentPage ? 'aria-current="page"' : "";
+        //     return `<li><a href="${link.href}" ${current}>${link.label}</a></li>`;
+        // })
+        // .join("");
     return `
         <a class="logo" href="index.html">${siteName}</a>
-        <nav>
-            <menu>
-                ${links}
-            </menu>
-        </nav>
         `;
 }
 
