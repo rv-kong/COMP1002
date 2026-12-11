@@ -27,6 +27,7 @@ main{
 
 h1{
     font-size: 5rem;
+    text-align: center;
 }
 
 /* Site Header */
@@ -63,12 +64,25 @@ h1{
         12px 0 10px rgba(0, 0, 0, 0.2);
 }
 /* Controller-Style Navigation */
+.controller-box{
+    display: flex;
+    flex-direction: column;
+}
+.controller-title{
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: center;
+    align-items: flex-start;
+    color: #4E4E4E;
+    font-weight: bolder;
+}
 .controller-nav{
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1.5rem;
     max-width: 600px;
-    margin: 20px auto;
+    margin: 0 0 20px 0;
     padding: 15px 30px;
     background: #E2E2E2;
     border-radius: 50px;
@@ -109,7 +123,7 @@ h1{
 .left{
     grid-column: 1;
     grid-row: 2;
-    border-radius: 4px 4px 0 0;
+    border-radius: 4px 0 0 4px;
 }
 .d-button-center{
     grid-column: 2;
@@ -118,12 +132,12 @@ h1{
 .right{
     grid-column: 3;
     grid-row: 2;
-    border-radius: 4px 4px 0 0;
+    border-radius: 0 4px 4px 0;
 }
 .down{
     grid-column: 2;
     grid-row: 3;
-    border-radius: 4px 4px 0 0;
+    border-radius: 0 0 4px 4px;
 }
 /* Center Buttons */
 .center-buttons{
@@ -141,7 +155,7 @@ h1{
 }
 .center-button::before{
     content:"";
-    width: 30px;
+    width: 35px;
     height: 10px;
     background: #4E4E4E;
     border-radius: 10px;
@@ -166,28 +180,55 @@ h1{
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 10px;
     transform: rotate(-15deg);
 }
 .bottom-buttons{
     display: flex;
     justify-content: center;
     align-items: center;
+    gap: 10px;
     transform: rotate(-15deg);
 }
 .round-button{
+    display: flex;
+    align-items: center;
+    justify-content: center;
     width: 44px;
     height: 44px;
     border-radius: 50%;
     color: #EEEAEA;
-    background: #ef233c;
     text-decoration: none;
     font-weight: bold;
     font-size: 15px;
-    box-shadow: 0 4px #8d0801;
 }
-
+.a-button{
+    background: #FF0000;
+    box-shadow: 0 4px #880000;
+}
+.b-button{
+    color: #8a8888;
+    background: #FFF600;
+    box-shadow: 0 4px #b6b000;
+}
+.x-button{
+    background: #0342DF;
+    box-shadow: 0 4px #02288a;
+}  
+.y-button{
+    color: #8a8888;
+    background: #13E02B;
+    box-shadow: 0 4px #0a7e18;
+}
+.round-button:active{
+    transform: translateY(2px);
+}
 /* Content */
-/* #content{
+#content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
 }
-#content-logo{
+/* #content-logo{
 } */

@@ -25,11 +25,11 @@ function createMetadata(title, description, robots = "index, follow"){
     `;
 }
 //Header
-function createHeader(currentPage){
+function createHeader(currentPage, link){
     return `
         <div>
             <figure>
-                <a href="index.html">
+                <a href="index.html" title="Return to Home">
                     <img src="img/Logo_SNES.png" alt="SNES Logo">
                 </a>
             </figure>
@@ -38,29 +38,32 @@ function createHeader(currentPage){
             <p class="logo">${siteName}</p>
             <p class="logo">Shop</p>
         </div>
-        <nav class="controller-nav" aria-label="Main Navigation">
-            <div class="d-pad">
-                <a href="" class="d-button up" title="Top of Page">\u25B3</a>
-                <a href="" class="d-button left" title="Last Product">\u25C1</a>
-                <div class="d-button-center"></div>
-                <a href="" class="d-button right" title="Next Product">\u25B7</a>
-                <a href="" class="d-button down" title="Bottom of Page">\u25BD</a>
-            </div>
-            <div class="center-buttons">
-                <a href="" class="center-button">SELECT</a>
-                <a href="" class="center-button">START</a>
-            </div>
-            <div class="buttons">
-                <div class="top-buttons">
-                    <a href="" class="round-button y-button" data-key=">Y</a>
-                    <a href="" class="round-button x-button">X</a>
+        <div class="controller-box">
+            <h2 class="controller-title">Navigational Remote Controller</h2>
+            <nav class="controller-nav" aria-label="Controller Navigation">
+                <div class="d-pad">
+                    <a href="#site-header" class="d-button up" title="Top of Page">\u25B3</a>
+                    <a href="${link.last}" class="d-button left" title="Last Product">\u25C1</a>
+                    <div class="d-button-center"></div>
+                    <a href="${link.next}" class="d-button right" title="Next Product">\u25B7</a>
+                    <a href="#site-footer" class="d-button down" title="Bottom of Page">\u25BD</a>
                 </div>
-                <div class="bottom-buttons">
-                    <a href="" class="round-button b-button">B</a>
-                    <a href="" class="round-button a-button">A</a>
+                <div class="center-buttons">
+                    <a href="about.html" class="center-button" title="About Page">SELECT</a>
+                    <a href="index.html" class="center-button" title="Home Page">START</a>
                 </div>
-            </div>
-        </nav>
+                <div class="buttons">
+                    <div class="top-buttons">
+                        <a href="contact.html" class="round-button y-button" title="Contact Us">Y</a>
+                        <a href="shop.html" class="round-button x-button" title="Shop">X</a>
+                    </div>
+                    <div class="bottom-buttons">
+                        <a href="" class="round-button b-button">B</a>
+                        <a href="" class="round-button a-button">A</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
         `;
 }
 

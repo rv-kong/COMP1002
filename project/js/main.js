@@ -1,19 +1,64 @@
 //Current Page
 const page = document.body.dataset.page;
-
+const controllerLinks = {
+    home: {
+        next: "product_one.html",
+        last: "product_thr.html"
+    },
+    about: {
+        next: "product_one.html",
+        last: "product_thr.html"
+    },
+    contact: {
+        next: "product_one.html",
+        last: "product_thr.html"
+    },
+    shop: {
+        next: "product_one.html",
+        last: "product_thr.html"
+    },
+    product_one: {
+        next: "product_two.html",
+        last: "product_thr.html"
+    },
+    product_two: {
+        next: "product_thr.html",
+        last: "product_one.html"
+    },
+    product_thr: {
+        next: "product_one.html",
+        last: "product_two.html"
+    }
+};
 //Add Metadata
 const pageMeta = {
     home: {
         title: "Home",
-        description: "Insert Home Description Here"
+        description: "Home Page"
     },
     about: {
         title: "About",
-        description: "Insert About Description Here"
+        description: "About SNES"
     },
     contact: {
         title: "Contact",
-        description: "Insert Contact Description Here"
+        description: "Contact Us!"
+    },
+    shop: {
+        title: "Shop",
+        description: "Shop for More!"
+    },
+    product_one: {
+        title: "SNES Console",
+        description: "Console with Wired Controller"
+    },
+    product_two: {
+        title: "Wireless Controllers",
+        description: "Upgrade your Controllers"
+    },
+    product_thr: {
+        title: "Game Pack Bundle",
+        description: "Variety of SNES Games in one Bundle"
     }
 };
 
@@ -29,5 +74,5 @@ const meta = pageMeta[page];
 renderHead(createMetadata(meta.title, meta.description, meta.robots));
 
 //Renders
-render("#site-header", createHeader(page));
+render("#site-header", createHeader(page, controllerLinks[page]));
 render("#site-footer", createFooter("Retro Product Micro-site"));
