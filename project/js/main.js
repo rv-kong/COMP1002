@@ -17,6 +17,13 @@ const pageMeta = {
     }
 };
 
+//ctaContent
+const ctaContent = {
+    home: { heading: "Home Content"},
+    about: {heading: "About Content"},
+    contact:{ heading: "Contact Content"}
+};
+
 //Build Metadata
 const meta = pageMeta[page];
 renderHead(createMetadata(meta.title, meta.description, meta.robots));

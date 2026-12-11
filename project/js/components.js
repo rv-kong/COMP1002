@@ -26,16 +26,41 @@ function createMetadata(title, description, robots = "index, follow"){
 }
 //Header
 function createHeader(currentPage){
-    // const links = navLinks
-    //All will be changed, just grabbing the skeleton code as the idea for implementation
-        // .map((link) => {
-        //     //Create SNES Controller, Highlight Button into Colour if Hovered
-        //     const current = link.page === currentPage ? 'aria-current="page"' : "";
-        //     return `<li><a href="${link.href}" ${current}>${link.label}</a></li>`;
-        // })
-        // .join("");
     return `
-        <a class="logo" href="index.html">${siteName}</a>
+        <div>
+            <figure>
+                <a href="index.html">
+                    <img src="img/Logo_SNES.png" alt="SNES Logo">
+                </a>
+            </figure>
+        </div>
+        <div>
+            <p class="logo">${siteName}</p>
+            <p class="logo">Shop</p>
+        </div>
+        <nav class="controller-nav" aria-label="Main Navigation">
+            <div class="d-pad">
+                <a href="" class="d-button up" title="Top of Page">\u25B3</a>
+                <a href="" class="d-button left" title="Last Product">\u25C1</a>
+                <div class="d-button-center"></div>
+                <a href="" class="d-button right" title="Next Product">\u25B7</a>
+                <a href="" class="d-button down" title="Bottom of Page">\u25BD</a>
+            </div>
+            <div class="center-buttons">
+                <a href="" class="center-button">SELECT</a>
+                <a href="" class="center-button">START</a>
+            </div>
+            <div class="buttons">
+                <div class="top-buttons">
+                    <a href="" class="round-button y-button" data-key=">Y</a>
+                    <a href="" class="round-button x-button">X</a>
+                </div>
+                <div class="bottom-buttons">
+                    <a href="" class="round-button b-button">B</a>
+                    <a href="" class="round-button a-button">A</a>
+                </div>
+            </div>
+        </nav>
         `;
 }
 
