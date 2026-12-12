@@ -25,7 +25,7 @@ function createMetadata(title, description, robots = "index, follow"){
     `;
 }
 //Header
-function createHeader(currentPage, link){
+function createHeader(link){
     return `
         <div>
             <figure>
@@ -68,8 +68,34 @@ function createHeader(currentPage, link){
 }
 
 //Footer
-function createFooter(name, year = new Date().getFullYear()){
+function createFooter(name, link, year = new Date().getFullYear()){
     return `
+        <div class="controller-box">
+            <h2 class="controller-title">Navigational Remote Controller</h2>
+            <nav class="controller-nav" aria-label="Controller Navigation">
+                <div class="d-pad">
+                    <a href="#site-header" class="d-button up" title="Top of Page">\u25B3</a>
+                    <a href="${link.last}" class="d-button left" title="Last Product">\u25C1</a>
+                    <div class="d-button-center"></div>
+                    <a href="${link.next}" class="d-button right" title="Next Product">\u25B7</a>
+                    <a href="#site-footer" class="d-button down" title="Bottom of Page">\u25BD</a>
+                </div>
+                <div class="center-buttons">
+                    <a href="about.html" class="center-button" title="About Page">SELECT</a>
+                    <a href="index.html" class="center-button" title="Home Page">START</a>
+                </div>
+                <div class="buttons">
+                    <div class="top-buttons">
+                        <a href="contact.html" class="round-button y-button" title="Contact Us">Y</a>
+                        <a href="shop.html" class="round-button x-button" title="Shop">X</a>
+                    </div>
+                    <div class="bottom-buttons">
+                        <a href="" class="round-button b-button">B</a>
+                        <a href="" class="round-button a-button">A</a>
+                    </div>
+                </div>
+            </nav>
+        </div>
         <h6>&copy; DeadMonkey</h6>
         <h6>${name} ${year}</h6>
         `;
