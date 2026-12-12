@@ -323,5 +323,27 @@ p{
     height: auto;
     object-fit: contain;
 }
-/* #content-logo{
-} */
+.shop-content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    height: 1500px;
+    width: 1200px;
+}
+.shop-content-item{
+    display: flex;
+    justify-content: space-around;
+    gap:50px;
+}
+.shop-content-item{
+    width: 1028px;
+    height: auto;
+    padding-bottom: 50px;
+}
+.shop-content-item-item{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 10px;
+}
