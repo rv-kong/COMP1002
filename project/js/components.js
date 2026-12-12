@@ -34,7 +34,7 @@ function createHeader(currentPage, link){
                 </a>
             </figure>
         </div>
-        <div>
+        <div class="site-brand">
             <p class="logo">${siteName}</p>
             <p class="logo">Shop</p>
         </div>

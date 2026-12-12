@@ -28,18 +28,42 @@ main{
 h1{
     font-size: 5rem;
     text-align: center;
+    text-shadow: 1px 1px 2px #000000;
 }
-
+h2{
+    color: #FF0000;
+    text-shadow: 1px 1px 2px #000000;
+}
+h3{
+    color: #FFF600;
+    text-shadow: 1px 1px 2px #000000;
+}
+h4{
+    color: #13E02B;
+    text-shadow: 1px 1px 2px #000000;
+}
+p{
+    color: #0342DF;
+    font-weight: bold;
+}
 /* Site Header */
 #site-header{
     display: flex;
-    justify-content: space-evenly;
+    justify-content:space-between;
     align-items: center;
+    position: relative;
     background-color: #EEEAEA;
+    position: relative;
     padding: 16px 40px;
     width: auto;
 }
-
+.site-brand{
+    position: absolute;
+    top: 10%;
+    left: 43%;
+    border: 5px solid #000000;
+    padding: 15px;
+}
 .logo{
     font-family: 'Arial Black', sans-serif;
     font-size: 5rem;
@@ -229,6 +253,39 @@ h1{
     flex-direction: column;
     justify-content: center;
     align-items: center;
+}
+.home_media{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 25px;
+    margin-bottom: 2rem;
+}
+.music{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.content2{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 20px;
+    margin-bottom: 2rem;
+}
+.content3{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+}
+.content3 img{
+    width: 300px;
+    max-width: 100%;
+    height: auto;
 }
 /* #content-logo{
 } */
