@@ -422,5 +422,28 @@ cite{
     box-shadow: 0px -20px;
     transform: rotateX(-40deg);
 }
+.button-toggle{
+    background-color: #8520D2;
+    border: none;
+    color: #E2E2E2;
+    padding: 10px;
+    text-align: center;
+    display: inline-block;
+    font-size: 1.5rem;
+    margin: 2px 8px;
+    cursor: pointer;
+    border: 2px solid #4E4E4E;
+    transition-duration: 0.4s;
+    width: 180px;
+    height: 52px;
+    transition: transform 0.3s ease;
+}
+.button-toggle:hover{
+    background-color: #CC98F4;
+    color: #4E4E4E;
+}
+.button-toggle.toggled{
+    transform: translateY(70px);
+}
 /* Won't be part of the Project */
 /* Idea: Add To Cart -> Inputs SNES Game into Top of Game Slot */

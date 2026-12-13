@@ -75,10 +75,24 @@ renderHead(createMetadata(meta.title, meta.description, meta.robots));
 
 //Shop Button Constants
 const cart = [];
+const toggleButtons = document.querySelectorAll(".button-toggle");
+const reset = document.querySelectorAll(".button-center")
 
 //Renders
 render("#site-header", createHeader(controllerLinks[page]));
 render("#site-footer", createFooter("Retro Product Micro-site", controllerLinks[page]));
-document.querySelectorAll(".shop-view-button").forEach((button) => {
-    viewProduct(button.dataset.url);
+document.querySelectorAll(".shop-view-button").forEach((toggleButtons) => {
+    viewProduct(toggleButtons.dataset.url);
 })
+toggleButtons.forEach((toggleButtons) => {
+    toggleButtons.addEventListener("click", () => {
+        toggleButtons.classList.toggle("toggled");
+    });
+});
+reset.forEach((reset) => {
+    reset.addEventListener("click", ()=> {
+        toggleButtons.forEach((addButton) => {
+            addButton.classList.remove("toggled");
+        });
+    });
+});
