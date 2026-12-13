@@ -147,3 +147,25 @@ function viewProduct(url, holdDuration = 200){
     btn.addEventListener("pointerleave", cancelHold);
     btn.addEventListener("pointercancel", cancelHold);
 }
+function setUpResetButton(resetButton, buttonsToReset, holdDuration = 200){
+    let holdTimer = null;
+
+    resetButton.addEventListener("pointerdown", (event)=>{
+        if(event.button !== 0 || holdTimer !== null) return;
+
+        holdTimer = setTimeout(() => {
+           holdTimer = null;
+            buttonsToReset.forEach((addButton) => {
+                addButton.classList.remove("toggled");
+            });
+        }, holdDuration);
+    });
+    function cancelHold(){
+        clearTimeout(holdTimer);
+        holdTimer = null;
+    }
+
+    resetButton.addEventListener("pointerup", cancelHold);
+    resetButton.addEventListener("pointerleave", cancelHold);
+    resetButton.addEventListener("pointercancel", cancelHold);
+}
