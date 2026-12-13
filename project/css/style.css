@@ -112,7 +112,8 @@ cite{
     display: flex;
     flex-direction: column;
     width: 450px;
-    max-width: 100%
+    max-width: 100%;
+    min-width: 450px;
 }
 .controller-title{
     display: flex;
@@ -285,7 +286,7 @@ cite{
     margin-bottom: 2rem;
 }
 .media img{
-    height: 600px;
+    max-height: 600px;
     width: auto;
 }
 .music{
@@ -448,3 +449,82 @@ cite{
 }
 /* Won't be part of the Project */
 /* Idea: Add To Cart -> Inputs SNES Game into Top of Game Slot */
+
+/* Responsive Design */
+/* Media Queries */
+/* Laptop L*/
+@media screen and (max-width:1500px){
+    #site-header{
+        max-width: 1500px;
+        height: auto;
+    }
+    #site-header img{
+        max-width: 400px;
+    }
+}
+/* Also Laptop L */
+@media screen and (max-width:1430px){
+    #site-header{
+        max-width: 1430px;
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        padding: 0;
+    }
+    .site-brand{
+        position: relative;
+        top: 0;
+        left: 0;
+    }
+}
+@media screen and (max-width:1200px){
+    .shop-content{
+        align-items: center;
+    }
+    .shop-content-item{
+        flex-direction: column;
+    }
+}
+/* Laptop */
+@media screen and (max-width:1165px){
+    .content2{
+        align-self: center;
+    }
+    .media{
+        flex-direction: column;
+    }
+}
+/* Closer to Tablet */
+@media screen and (max-width:875px){
+    #site-header{
+        width: 875px;
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: flex-start;
+        padding: 0;
+    }
+}
+/* Tablet */
+@media screen and (max-width:768px){
+    #site-header{
+        max-width: 768px;
+        height: auto;
+        flex-direction: column;
+        flex-grow: auto;
+    }
+    #site-header img{
+        max-width: 300px;
+    }
+    #site-footer{
+        margin-right: 0;
+    }
+    .about-content{
+        max-width: 768px;
+        height: auto;
+        align-items: center;
+    }
+    .about-items{
+        max-width: 50%;
+        flex-wrap: wrap;
+    }
+}

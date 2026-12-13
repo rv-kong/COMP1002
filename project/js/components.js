@@ -18,7 +18,7 @@ function createMetadata(title, description, robots = "index, follow"){
     const fullTitle = `${title} / Retro Product Micro-site`;
     return `
         <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <meta name="robots" content="${escapeAttribute(robots)}">
         <meta name="description" content="${escapeAttribute(description)}">
         <title>${escapeAttribute(fullTitle)}</title>
