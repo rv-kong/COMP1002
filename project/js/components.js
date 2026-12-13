@@ -59,7 +59,7 @@ function createHeader(link){
                     </div>
                     <div class="bottom-buttons">
                         <a href="javascript: showCart(cart)" class="round-button b-button">B</a>
-                        <a href="" class="round-button a-button">A</a>
+                        <a href="javascript: purchaseCart(cart)" class="round-button a-button">A</a>
                     </div>
                 </div>
             </nav>
@@ -91,7 +91,7 @@ function createFooter(name, link, year = new Date().getFullYear()){
                     </div>
                     <div class="bottom-buttons">
                         <a href="javascript: showCart(cart)" class="round-button b-button">B</a>
-                        <a href="javascript:" class="round-button a-button">A</a>
+                        <a href="javascript: purchaseCart(cart)" class="round-button a-button">A</a>
                     </div>
                 </div>
             </nav>
@@ -172,8 +172,15 @@ function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 200)
 }
 function showCart(cart){
     const message = cart.length
-        ? `Cart: ${cart.join(", ")}`
+        ? `Cart: \n${cart.join("\n")}\n\nPress A to Confirm Purchase`
         : "Your cart is empty.";
-        
+    
+    alert(message);
+}
+function purchaseCart(cart){
+    const message = cart.length
+        ? `Purchased: ${cart.join(", ")}`
+        : "Cannot purchase empty cart.";
+    
     alert(message);
 }
