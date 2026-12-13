@@ -81,14 +81,18 @@ const reset = document.querySelectorAll(".button-center")
 //Renders
 render("#site-header", createHeader(controllerLinks[page]));
 render("#site-footer", createFooter("Retro Product Micro-site", controllerLinks[page]));
-document.querySelectorAll(".shop-view-button").forEach((toggleButtons) => {
-    viewProduct(toggleButtons.dataset.url);
-})
+
+//View Product
+document.querySelectorAll(".shop-view-button").forEach((button) => {
+    viewProduct(button.dataset.url);
+});
+//Add To Cart
 toggleButtons.forEach((toggleButtons) => {
     toggleButtons.addEventListener("click", () => {
         toggleButtons.classList.toggle("toggled");
     });
 });
+//Reset
 reset.forEach((reset) => {
     reset.addEventListener("click", ()=> {
         toggleButtons.forEach((addButton) => {
