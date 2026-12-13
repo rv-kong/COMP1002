@@ -147,7 +147,7 @@ function viewProduct(url, holdDuration = 200){
     btn.addEventListener("pointerleave", cancelHold);
     btn.addEventListener("pointercancel", cancelHold);
 }
-function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 200){
+function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 150){
     let holdTimer = null;
 
     resetButton.addEventListener("pointerdown", (event)=>{
