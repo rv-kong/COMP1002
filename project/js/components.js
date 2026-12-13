@@ -1,13 +1,6 @@
 //Reusable Const
 const siteName = "SNES";
 
-//NavLinks
-const navLinks = [
-    { label: "Home", href: "index.html", page: "home"},
-    { label: "About", href: "about.html", page: "about"},
-    { label: "Contact", href: "contact.html", page: "contact"}
-];
-
 //Functions
 //Safety Function
 function escapeAttribute(text){
@@ -117,9 +110,8 @@ function render(selector, html){
 function renderHead(html){
     document.head.insertAdjacentHTML("afterbegin", html);
 }
-//Shop View Button
 
-//View Product, Hold to Open mini product window
+//Shop View Product, Hold to Open mini product window
 function viewProduct(url, holdDuration = 200){
     const btn = document.querySelector(`[data-url="${url}"]`);
     if(!btn) return;
@@ -147,6 +139,7 @@ function viewProduct(url, holdDuration = 200){
     btn.addEventListener("pointerleave", cancelHold);
     btn.addEventListener("pointercancel", cancelHold);
 }
+//Shop Reset Button, Hold to Reset Cart(Undo all Add to Cart)
 function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 150){
     let holdTimer = null;
 
@@ -170,6 +163,7 @@ function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 150)
     resetButton.addEventListener("pointerleave", cancelHold);
     resetButton.addEventListener("pointercancel", cancelHold);
 }
+// Display Cart
 function showCart(cart){
     const message = cart.length
         ? `Cart: \n${cart.join("\n")}\n\nPress A to Confirm Purchase`
@@ -177,6 +171,7 @@ function showCart(cart){
     
     alert(message);
 }
+// Purchase Cart Items (For Show Only)
 function purchaseCart(cart){
     const message = cart.length
         ? `Purchased: ${cart.join(", ")}`

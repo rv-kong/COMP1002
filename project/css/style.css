@@ -4,6 +4,8 @@
     src: url("../fonts/PressStart2P.ttf");
     font-weight: bold;
 }
+
+/* Elements */
 *{
     box-sizing: border-box;
     margin: 0;
@@ -58,6 +60,7 @@ cite{
     color: #CC98F4;
     text-shadow: 0 0 5px #8520D2;
 }
+
 /* Site Header */
 #site-header{
     display: flex;
@@ -77,6 +80,8 @@ cite{
 #site-footer .controller-box{
     align-self: flex-end;
 }
+
+/* Site Header Classes */
 .site-brand{
     position: absolute;
     top: 10%;
@@ -107,6 +112,7 @@ cite{
         10px 0 10px rgba(0, 0, 0, 0.25),
         12px 0 10px rgba(0, 0, 0, 0.2);
 }
+
 /* Controller-Style Navigation */
 .controller-box{
     display: flex;
@@ -137,7 +143,8 @@ cite{
     box-shadow: 0 8px 0 #979797, 0 15px 20px rgba(0, 0, 0, 0.4);
     user-select: none;
 }
-/* Direction-Pad */
+
+/* Direction-Pad for Controller*/
 .d-pad{
     display: grid;
     grid-template-columns: repeat(3, 30px);
@@ -186,7 +193,7 @@ cite{
     grid-row: 3;
     border-radius: 0 0 4px 4px;
 }
-/* Center Buttons */
+/* Center Buttons on Controller (Select and Start) */
 .center-buttons{
     display: flex;
     gap: 15px;
@@ -215,7 +222,7 @@ cite{
     transform: rotate(-15deg) translateY(2px);
     box-shadow: 0 1px 0 #EEEAEA;
 }
-/* Right Side Buttons */
+/* Right Side Buttons (ABXY) */
 .buttons{
     display: flex;
     flex-direction: column;
@@ -270,7 +277,9 @@ cite{
 .round-button:active{
     transform: translateY(2px);
 }
+
 /* Content */
+/* Main Elements */
 .content{
     display: flex;
     flex-direction: column;
@@ -315,6 +324,7 @@ cite{
     max-width: 100%;
     height: auto;
 }
+/* About Page */
 .about-content{
     display: flex;
     flex-direction: column;
@@ -337,6 +347,7 @@ cite{
     height: auto;
     object-fit: contain;
 }
+/* Shop Page */
 .shop-content{
     display: flex;
     flex-direction: column;
@@ -528,3 +539,4 @@ cite{
         flex-wrap: wrap;
     }
 }
+/* Good Enough for Me */

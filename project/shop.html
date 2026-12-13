@@ -1,18 +1,23 @@
 <!DOCTYPE html>
 <html lang="en">
     <head>
+        <!-- Required for HTML Validator -->
         <meta charset="UTF-8">
         <title>Shop</title>
+        <!-- Javascript Metadata -->
         <link rel="stylesheet" href="./css/style.css">
         <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
         <script src="./js/components.js" defer></script>
         <script src="./js/main.js" defer></script>
     </head>
     <body data-page="shop">
+        <!-- Javascript Header -->
         <header id="site-header"></header>
+        <!-- Main Content -->
         <main>
             <section class="content">
                 <h1>SNES Shop</h1>
+                <!-- Media -->
                 <div class="media">
                     <figure>
                         <img src="./img/store.png" alt="Earthbound Store">
@@ -25,6 +30,7 @@
                         </audio>
                     </div>
                 </div>
+                <!-- Items -->
                 <h1>Our Selection</h1>
                 <div class="shop-content">
                     <div class="shop-content-item">
@@ -34,6 +40,7 @@
                             <h3>$100</h3>
                             <h4>Includes SNES Console, Console Cables, and 1 Wired Controller</h4>
                             <p>A Classic!</p>
+                            <!-- SNES Console Flexbox with Interactive Buttons -->
                             <div class="shop-buttons">
                                 <button type="button" class="button shop-view-button" data-url="product_one.html">View</button>
                                 <button type="button" class="button-center">Reset</button>
@@ -48,6 +55,7 @@
                             <h3>$100</h3>
                             <h4>Includes 12 Classic Games</h4>
                             <p>Plenty Hours of Fun!</p>
+                            <!-- SNES Console Flexbox with Interactive Buttons -->
                             <div class="shop-buttons">
                                 <button type="button" class="button shop-view-button" data-url="product_two.html">View</button>
                                 <button type="button" class="button-center">Reset</button>
@@ -62,6 +70,7 @@
                             <h3>$100</h3>
                             <h4>Includes 2 Wireless Controllers</h4>
                             <p>Truly an Upgrade!</p>
+                            <!-- SNES Console Flexbox with Interactive Buttons -->
                             <div class="shop-buttons">
                                 <button type="button" class="button shop-view-button" data-url="product_thr.html">View</button>
                                 <button type="button" class="button-center">Reset</button>
@@ -70,13 +79,16 @@
                         </div>
                     </div>
                 </div>
+                <!-- Website Directing -->
                 <h2>Hold View to View Item</h2>
                 <h3>Click Add to Cart to Purchase</h3>
                 <h2>Hold Reset to Undo Selections</h2>
                 <h3>Press B to Show Cart</h3>
+                <!-- Website Direction -->
                 <h4>Use the D-Pad and Press Left or Right to See More for Each Product</h4>
             </section>
         </main>
+        <!-- Javascript Footer -->
         <footer id="site-footer"></footer>
     </body>
 </html>
