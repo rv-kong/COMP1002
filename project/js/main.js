@@ -87,13 +87,21 @@ document.querySelectorAll(".shop-view-button").forEach((button) => {
 });
 
 //Add To Cart
-toggleButtons.forEach((toggleButtons) => {
-    toggleButtons.addEventListener("click", () => {
-        toggleButtons.classList.toggle("toggled");
+toggleButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+        const isAdded = button.classList.toggle("toggled");
+        const key = button.dataset.key;
+        
+        if(isAdded){
+            cart.push(key);
+        } else {
+            const index = cart.indexOf(key);
+            if (index !== -1) cart.splice(index, 1);
+        }
     });
 });
 
 //Reset
 document.querySelectorAll(".button-center").forEach((button) => {
-    setUpResetButton(button, toggleButtons);
+    setUpResetButton(button, toggleButtons, cart);
 });

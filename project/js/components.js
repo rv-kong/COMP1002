@@ -58,7 +58,7 @@ function createHeader(link){
                         <a href="shop.html" class="round-button x-button" title="Shop">X</a>
                     </div>
                     <div class="bottom-buttons">
-                        <a href="" class="round-button b-button">B</a>
+                        <a href="javascript: showCart(cart)" class="round-button b-button">B</a>
                         <a href="" class="round-button a-button">A</a>
                     </div>
                 </div>
@@ -90,8 +90,8 @@ function createFooter(name, link, year = new Date().getFullYear()){
                         <a href="shop.html" class="round-button x-button" title="Shop">X</a>
                     </div>
                     <div class="bottom-buttons">
-                        <a href="" class="round-button b-button">B</a>
-                        <a href="" class="round-button a-button">A</a>
+                        <a href="javascript: showCart(cart)" class="round-button b-button">B</a>
+                        <a href="javascript:" class="round-button a-button">A</a>
                     </div>
                 </div>
             </nav>
@@ -147,7 +147,7 @@ function viewProduct(url, holdDuration = 200){
     btn.addEventListener("pointerleave", cancelHold);
     btn.addEventListener("pointercancel", cancelHold);
 }
-function setUpResetButton(resetButton, buttonsToReset, holdDuration = 200){
+function setUpResetButton(resetButton, buttonsToReset, cart, holdDuration = 200){
     let holdTimer = null;
 
     resetButton.addEventListener("pointerdown", (event)=>{
@@ -158,6 +158,7 @@ function setUpResetButton(resetButton, buttonsToReset, holdDuration = 200){
             buttonsToReset.forEach((addButton) => {
                 addButton.classList.remove("toggled");
             });
+            cart.length = 0;
         }, holdDuration);
     });
     function cancelHold(){
@@ -168,4 +169,11 @@ function setUpResetButton(resetButton, buttonsToReset, holdDuration = 200){
     resetButton.addEventListener("pointerup", cancelHold);
     resetButton.addEventListener("pointerleave", cancelHold);
     resetButton.addEventListener("pointercancel", cancelHold);
+}
+function showCart(cart){
+    const message = cart.length
+        ? `Cart: ${cart.join(", ")}`
+        : "Your cart is empty.";
+        
+    alert(message);
 }
