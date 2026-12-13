@@ -117,3 +117,33 @@ function render(selector, html){
 function renderHead(html){
     document.head.insertAdjacentHTML("afterbegin", html);
 }
+//Shop View Button
+
+//View Product, Hold to Open mini product window
+function viewProduct(url, holdDuration = 200){
+    const btn = document.querySelector(`[data-url="${url}"]`);
+    if(!btn) return;
+
+    let holdTimer = null;
+
+    btn.addEventListener("pointerdown", (event)=>{
+        if(event.button !== 0 || holdTimer !== null) return;
+
+        holdTimer = setTimeout(() => {
+           holdTimer = null;
+            window.open(
+            btn.dataset.url, 
+            "miniwindow",
+            "width=768, height=870, left=200, top=100"
+           )
+        }, holdDuration);
+    });
+    function cancelHold(){
+        clearTimeout(holdTimer);
+        holdTimer = null;
+    }
+
+    btn.addEventListener("pointerup", cancelHold);
+    btn.addEventListener("pointerleave", cancelHold);
+    btn.addEventListener("pointercancel", cancelHold);
+}

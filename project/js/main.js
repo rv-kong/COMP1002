@@ -73,6 +73,12 @@ const ctaContent = {
 const meta = pageMeta[page];
 renderHead(createMetadata(meta.title, meta.description, meta.robots));
 
+//Shop Button Constants
+const cart = [];
+
 //Renders
 render("#site-header", createHeader(controllerLinks[page]));
 render("#site-footer", createFooter("Retro Product Micro-site", controllerLinks[page]));
+document.querySelectorAll(".shop-view-button").forEach((button) => {
+    viewProduct(button.dataset.url);
+})

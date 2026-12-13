@@ -366,6 +366,7 @@ cite{
     height:100%;
     width: 500px;
 }
+/* SNES Console Style Button Model */
 .shop-buttons{
     align-self: center;
     display: flex;
@@ -419,5 +420,7 @@ cite{
 }
 .button-center:active{
     box-shadow: 0px -20px;
-    transform: rotateX(-45deg);
+    transform: rotateX(-40deg);
 }
+/* Won't be part of the Project */
+/* Idea: Add To Cart -> Inputs SNES Game into Top of Game Slot */
